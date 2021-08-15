@@ -57,6 +57,8 @@
 
 - 2 + 1 세일
 
+    문제 : [https://www.acmicpc.net/problem/11508](https://www.acmicpc.net/problem/11508)
+
     ![2](https://user-images.githubusercontent.com/39300449/129475696-ab240edc-fdf9-4c4d-9e3b-7dff4c2c5c98.png)
 
     ![2-1](https://user-images.githubusercontent.com/39300449/129475693-3cc826bc-7a4c-474c-ac89-8a020267bc20.png)
